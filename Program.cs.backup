@@ -1,0 +1,332 @@
+﻿#region Task 1
+//class Program
+//{
+//    static int[] MakePositive(int[] numbers)
+//    {
+//        for (int i = 0; i < numbers.Length; i++)
+//        {
+//            if (numbers[i] < 0)
+//            {
+//                numbers [i] *= -1 ;
+//            }
+//        }
+//        return numbers;
+//    }
+//    static void Main()
+//    {
+//        int[] arr = { 5, -3, 8, -10, 2 };
+
+//        int[] result = MakePositive(arr);
+
+//            for (int i = 0; i < result.Length; i++)
+//        {
+//            Console.WriteLine(result[i]);
+//        }
+//    }
+//}
+#endregion
+
+#region Task 2
+//class Program
+//{
+//    static string Repeat(string word, int count = 1)
+//    {
+//        string result = "";
+//        for (int i = 0; i < count; i++)
+//        {
+//            result += word;
+//        }
+//        return result;
+//    }
+//    static void Main()
+//    {
+//        Console.WriteLine(Repeat("Ha!"));     // Ha!
+//        Console.WriteLine(Repeat("Ha!", 2));  // Ha!Ha!
+//        Console.WriteLine(Repeat("Ha!", 3));  // Ha!Ha!Ha!
+//    }
+//}
+#endregion
+
+#region TASK 3
+//class Program
+//{
+//    static string RemoveDuplicates(string word)
+//    {
+//string result = "";
+//        for (int i = 0; i < word.Length; i++)
+//        {
+//            if (!result.Contains(word[i]))
+//            {
+//                result += word[i];
+//            }
+//        }
+//return result;
+//}
+//static void Main()
+//{
+//    Console.WriteLine ( RemoveDuplicates("salam"));
+//}
+//}
+#endregion
+
+#region Task 4
+//string text = "Men CSharp oyrenirem";
+//string[] words = text.Split(' ');
+//foreach (string word in words)
+//{
+//    Console.WriteLine(word);
+//}
+#endregion
+
+#region Task 5
+//string text = "Helloworld";
+//string result = text.Substring(0, 4);
+//    Console.WriteLine(result);
+
+#endregion
+
+#region Task 6
+//class Praogram
+//{
+//    static string GetDomain(string email)
+//    {
+//        int index = email.IndexOf('@');
+//        string domain = email.Substring(index + 1);
+//        return domain;
+//    }
+//    static void Main()
+//    {
+//        string result = GetDomain("test@code.edu.az");
+//        Console.WriteLine(result);
+//    }
+//}
+#endregion
+
+#region Task 7
+//class Program
+//{
+//    static bool IsOnLyLetters(string text)
+//    {
+//        foreach (char letter in text)
+//        {
+//            if (!Char.IsLetter(letter))
+//            {
+//                return false;
+//            }
+//        }
+//        return true;
+//    }
+
+//    static void Main()
+//    {
+//        bool result = IsOnLyLetters("Salam123");
+//        Console.WriteLine(result);
+//    }
+//}
+#endregion
+
+#region Task 8
+//class Program
+//{
+//    static string Capitalize(string text)
+//    {
+//        string lower = text.ToLower();
+//        string first = lower.Substring(0, 1).ToUpper();
+//        string rest = lower.Substring(1);
+//        string result = first + rest;
+//        return result;
+//    }
+//    static void Main()
+//    {
+//        string text = "saLAm nEceSen";
+//        string result = Capitalize(text);
+//        Console.WriteLine(result);
+//    }
+//}
+#endregion
+
+#region Task 9
+//class Program
+//{
+//    static string[] Getnames(string[] fullNames)
+//    {
+//        string[] names = new string[fullNames.Length];
+
+//        int index = 0;
+//        foreach (string name in fullNames)
+//        {
+//            string[] parts = name.Split(' ');
+//            names[index] = parts[0];
+//            index++;
+//        }
+//        return names;
+
+//    }
+//    static void Main()
+//    {
+//        string[] fullnames = { "Ali Aliyev", "Leyla Abbasova", "Faiq Yusifov" };
+//        string[] result = Getnames(fullnames);
+//        foreach (string name in result)
+//        {
+//            Console.WriteLine(name);
+//        }
+//    }
+//}
+#endregion
+
+#region 2 ci hisse Task 1
+//string word = Console.ReadLine();
+//word = word.ToUpper();
+//Console.WriteLine(word);
+#endregion
+
+#region 2 ci hisse Task 2
+//string sentence = Console.ReadLine();
+//sentence = sentence.ToLower();
+//Console.WriteLine(sentence);
+#endregion
+#region 2 ci hisse Task 3
+//string word = Console.ReadLine();
+//Console.WriteLine(word.Length);
+#endregion
+#region 2 ci hisse Task 4
+//string text = Console.ReadLine();
+//text = text.Trim();
+//Console.WriteLine(text);
+#endregion
+#region 2 ci hisse Task 5
+//string sentence = Console.ReadLine();
+//string word = Console.ReadLine();
+//bool IsFound = sentence.Contains(word);
+//Console.WriteLine(word);
+#endregion
+#region 2 ci hisse Task 6
+//string email = Console.ReadLine();
+//bool isGmail = email.EndsWith("gmail.com");
+//Console.WriteLine(isGmail);
+#endregion
+#region 2 ci hisse Task 7
+//string sentence = Console.ReadLine();
+//sentence = sentence.Replace("Java", "C#");
+//Console.WriteLine(sentence);
+#endregion
+#region 2 ci hisse Task 8
+//string word = Console.ReadLine();
+//Console.WriteLine(word[0]);
+#endregion
+#region 2 ci hisse Task 9
+//string word =Console.ReadLine();
+//string symbol =Console.ReadLine();
+//int index = word.IndexOf(symbol);
+//if (index == -1)
+//{
+//    Console.WriteLine("Simvol tapilmadi");
+//}
+//else
+//{
+//    Console.WriteLine(index);
+//}
+#endregion
+#region 3 ci hisse Task 1
+// * char -C# da yalniz bir simvol saxlamaq ucun istifade olunan deyer tipidir(Value Type)
+// */
+//char letter = 'A';
+//char symbol = '!';
+//char number = '5';
+//Console.WriteLine(letter);
+//Console.WriteLine(symbol);
+//Console.WriteLine(number);
+#endregion
+#region 3 ci hisse Task 2
+//char symbol = Convert.ToChar(Console.ReadLine());
+//Console.WriteLine(symbol);
+#endregion
+#region 3 ci hisse Task 3
+//char symbol = Convert.ToChar(Console.ReadLine());
+//int ascii = (int)symbol;
+//Console.WriteLine(ascii);
+#endregion
+#region 3 ci hisse Task 4
+//string letter = Console.ReadLine();
+//letter = letter.ToUpper();
+//Console.WriteLine(letter);
+#endregion
+#region 3 ci hisse Task 5
+//string letter = Console.ReadLine();
+//letter = letter.ToLower();
+//Console.WriteLine(letter);
+#endregion
+#region 3 ci hisse Task 6
+//char symbol = Convert.ToChar(Console.ReadLine());
+//bool IsLetter = char.IsLetter(symbol);
+//bool IsDigit = char.IsDigit(symbol);
+//if (IsLetter)
+//{
+//    Console.WriteLine("reqemdir");
+//}
+//else if (IsDigit)
+//{
+//    Console.WriteLine("reqemdir");
+//}
+//else
+//{
+//    Console.WriteLine("hec bir simvol yoxdur");
+//}
+#endregion
+#region 3 ci hisse Task 7
+//string letter = Console.ReadLine();
+//letter = letter.ToLower();
+//char[] vowels = { 'a', 'e', 'i', 'o', 'u' };
+//bool isVowel = false;
+//foreach (char vowel in vowels)
+//{
+//    if (letter[0] == vowel)
+//    {
+//        isVowel = true;
+//        break;
+//    }
+//}
+//if (isVowel)
+//{
+//    Console.WriteLine("saitdir");
+//}
+//else
+//{
+//    Console.WriteLine("samitdir");
+//}
+#endregion
+#region 3 ci hisse Task 8
+//class Program
+//{
+//    static void Main()
+//    {
+//        char symbol = Convert.ToChar(Console.ReadLine());
+//        if (char.IsDigit(symbol))
+//        {
+//            Console.WriteLine("digit");
+//        }
+//        else
+//        {
+//            Console.WriteLine("not digit");
+//        }
+//    }
+//}
+#endregion
+#region 3 ci hisse Task 9
+//char symbol1= Convert.ToChar(Console.ReadLine());
+//char symbol2= Convert.ToChar(Console.ReadLine());
+//if (symbol1 == symbol2)
+//{
+//    Console.WriteLine("same");
+//}
+//else
+//{
+//    Console.WriteLine("not same");
+//}
+#endregion
+#region 3 ci hisse Task 10
+char letter = Convert.ToChar(Console.ReadLine());
+int position = (int)letter - 96;
+Console.WriteLine(position);
+#endregion
+
